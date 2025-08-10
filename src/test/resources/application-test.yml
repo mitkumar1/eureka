@@ -1,0 +1,35 @@
+server:
+  port: 8761
+spring:
+  application:
+    name: eureka
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888/}
+  security:
+    user:
+      name: test
+      password: test
+    # disables security for test profile
+    # for Spring Boot 3.5+, this disables all web security in test
+  main:
+    allow-bean-definition-overriding: true
+eureka:
+  client:
+    registerWithEureka: false
+    fetchRegistry: false
+  server:
+    waitTimeInMsWhenSyncEmpty: 0
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+  server:
+    port: 8761
+  security:
+    enabled: false
+    # disables security for actuator endpoints in test
+    # for Spring Boot 3.5+, this disables all actuator endpoint security

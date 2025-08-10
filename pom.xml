@@ -3,7 +3,7 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
-	<groupId>org.demo</groupId>
+	<groupId>com.kumar.mithlesh.eureka</groupId>
 	<artifactId>eureka</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>jar</packaging>
@@ -12,9 +12,9 @@
 	<description>Eureka Server demo project</description>
 
 	<parent>
-		<groupId>org.springframework.boot</groupId>
-		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.4.0</version>
+		   <groupId>org.springframework.boot</groupId>
+		   <artifactId>spring-boot-starter-parent</artifactId>
+	   <version>3.5.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 
@@ -36,24 +36,32 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-security</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
 	</dependencies>
 
 	<dependencyManagement>
 		<dependencies>
 			<dependency>
-				<groupId>org.springframework.cloud</groupId>
-				<artifactId>spring-cloud-dependencies</artifactId>
-				<version>2024.0.0</version>
-				<type>pom</type>
-				<scope>import</scope>
+				   <groupId>org.springframework.cloud</groupId>
+				   <artifactId>spring-cloud-dependencies</artifactId>
+				   <version>2025.0.0</version>
+				   <type>pom</type>
+				   <scope>import</scope>
 			</dependency>
 		</dependencies>
 	</dependencyManagement>
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<start-class>eurekademo.EurekaApplication</start-class>
-		<java.version>17</java.version>
+	<start-class>com.kumar.mithlesh.eureka.EurekaApplication</start-class>
+	<java.version>21</java.version>
 		<docker.image.prefix>springcloud</docker.image.prefix>
 	</properties>
 

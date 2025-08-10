@@ -22,11 +22,7 @@ local.properties
 .loadpath
 .settings
 .springBeans
-.gradle
-!gradle-wrapper.jar
-build
-bin
-git.properties
+build/
 
 # External tool builders
 .externalToolBuilders/
